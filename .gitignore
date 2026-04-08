@@ -1,0 +1,15 @@
+# Ignore everything
+*
+
+# Except R_scripts folder and its contents
+!R_scripts/
+!R_scripts/**
+
+# And the README and .gitignore themselves
+!README.md
+!.gitignore
+
+# Mac and RStudio junk
+.DS_Store
+.Rproj.user/
+.Rhistory
