@@ -1,7 +1,7 @@
-# Replication Repository: [THESIS TITLE]
+# Replication Repository: Thesis - Where does the money go? Barriers to fine-grained spatial tracking of biodiversity conservation aid
 
 **Author:** Samantha Lee  
-**Program:** Environmental Change and Global Sustainability, University of Helsinki  
+**Program:** Master's Programme in Environmental Change and Global Sustainability, University of Helsinki  
 **Year:** 2026
 
 ## Overview
@@ -57,7 +57,7 @@ should be run in the order described below.
 
 ## R Packages Required
 
-[List packages here — e.g., tidyverse, sf, ggplot2, patchwork, dplyr, tidyr, stringdist]
+tidyverse, sf, ggplot2, patchwork, dplyr, tidyr, stringdist
 
 ## Notes
 

@@ -74,7 +74,7 @@ precision_labels <- c(
 plot1 <- ggplot(precision_counts, aes(x = precision_code, y = n, fill = bio_category)) +
   geom_col() +
   labs(
-    title = "Distribution of Precision Codes",
+    title = "A. Distribution of Precision Codes",
     x = "Precision Code",
     y = "Number of Projects",
     fill = "Category"
@@ -101,7 +101,7 @@ precision_pct <- precision_counts %>%
 plot2 <- ggplot(precision_pct, aes(x = precision_code, y = percent, fill = bio_category)) +
   geom_col() +
   labs(
-    title = "Proportion of Biodiversity-Related Projects \nby Precision Code",
+    title = "B. Proportion of Biodiversity-Related Projects \nby Precision Code",
     x = "Precision Code",
     y = "% of Projects",
     fill = "Category"
